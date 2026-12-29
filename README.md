@@ -1,4 +1,4 @@
-# Hello friend 👋, I'm Patrick Castro! 🤖
+# Hello fellow Human 👋, I'm Patrick Castro! 🤖
 
 ## 💻 About Me
 
