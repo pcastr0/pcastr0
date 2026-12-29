@@ -22,7 +22,7 @@ I am a Software Engineer with extensive experience in building/supporting cloud-
 
 ## 📫 How to Reach Me
 
-- **Email**: [patrickp.castro@gmail.com](mailto:patrickp.castro@protonmail.com)
+- **Email**: [ppccastro@proton.me](mailto:ppccastro@proton.me)
 - **LinkedIn**: [Patrick Paul C Castro](https://www.linkedin.com/in/patrickpcastro)
 
 ## 🤝 Let's Connect!
